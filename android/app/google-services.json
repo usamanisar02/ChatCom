@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1028832592573",
+    "project_id": "chatcom-f8dd7",
+    "storage_bucket": "chatcom-f8dd7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028832592573:android:7eaa2f72065cc653476dd4",
+        "android_client_info": {
+          "package_name": "com.example.gifty_com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg7efdfBGGOFj2Kdp2oWILgCbznExiJr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
